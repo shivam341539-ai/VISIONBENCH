@@ -1,86 +1,45 @@
-# 🔍 VISIONBENCH
-### AI-Powered Visual Understanding & Evaluation Platform
+# 🔬 VISIOBENCH — Visual Intelligence Benchmarking System
 
-VISIONBENCH is a project designed to evaluate how accurately AI models understand and interpret visual information.
+**VISIOBENCH** is an AI-powered visual intelligence evaluation platform designed to test how accurately multimodal AI models understand charts and visual data.
 
-AI models can describe images, analyze charts, and answer questions about visual content. But how reliable are their answers?
-
-VISIONBENCH aims to test this by comparing AI-generated answers against independently verified answers.
-
-## 🚀 Key Features
-
-- **Visual Question Answering:** Test AI models on image-based questions.
-- **Chart Understanding:** Evaluate how accurately AI interprets charts and graphs.
-- **AI Answer Evaluation:** Compare AI-generated answers with verified answers.
-- **Accuracy Measurement:** Identify correct and incorrect AI predictions.
-- **Visual Task Testing:** Use visual questions to assess AI understanding.
+## 🚀 Features
+- Generates synthetic charts with random datasets.
+- Creates visual reasoning questions.
+- Maintains verified ground-truth answers.
+- Uses Google's Gemini AI for visual analysis.
+- Evaluates AI responses against verified answers.
+- Displays evaluation results through an interactive Streamlit dashboard.
 
 ## 🛠️ Tech Stack
-
 - Python
+- Streamlit
+- Matplotlib
 - Google Gemini API
-- HTML / CSS (if used in the interface)
+- Pillow
+- Pandas
 
-## ⚙️ Installation & Setup
+## ▶️ Run Locally
 
-### 1. Clone the repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-### 2. Open the project folder
+Install dependencies:
 
 ```bash
-cd VISIONBENCH
+pip install streamlit matplotlib pillow pandas python-dotenv google-genai
 ```
 
-### 3. Create a virtual environment
-
-```bash
-python -m venv .venv
-```
-
-### 4. Activate the environment (Windows)
-
-```bash
-.venv\Scripts\activate
-```
-
-### 5. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 6. Configure API Key
-
-Create a `.env` file in the project directory and add your Gemini API key:
+Create a `.env` file and add your Gemini API key:
 
 ```env
-GEMINI_API_KEY=your_api_key_here
+GEMINI_API_KEY=your_api_key
 ```
 
-Never share your API key publicly.
-
-### 7. Run the application
+Run the application:
 
 ```bash
-python app.py
+streamlit run app.py
 ```
 
-## 📸 Application Preview
+## 🎯 Objective
+To benchmark visual reasoning capabilities of AI models using synthetic visual challenges and independently verified answers.
 
-Add screenshots of the VISIONBENCH application here.
-
-## 🎯 Project Objective
-
-The goal of VISIONBENCH is to build a system that helps measure the visual understanding capabilities of AI models through structured tasks and independently verified answers.
-
-## 👨‍💻 Developer
-
-Developed as a project based on AI-powered visual understanding and evaluation.
-
----
-
-**VISIONBENCH — Testing How Well AI Sees.**
+**Project:** VISIOBENCH  
+**Category:** Multimodal AI Evaluation
